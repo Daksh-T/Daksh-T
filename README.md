@@ -18,9 +18,3 @@ I'm a **Global Scholar** and **Bonner Leader** at **Sewanee: The University of t
 - **LinkedIn:** https://linkedin.com/in/daksh-tyagi-dev
 - **Email:** dakshtyagi94@gmail.com
 - **Blog (Archived):** While I'm not actively writing, you can find my past thoughts at [Forever Learning](https://foreverlearning.hashnode.dev/).
-
----
-
-### 📊 My GitHub Stats
-
-![Daksh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Daksh-T&show_icons=true)
