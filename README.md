@@ -1,20 +1,19 @@
 ## Hi, I'm Daksh 👋
 
-A future-focused student and builder, passionate about creating tech that addresses complex problems at the intersection of community, climate, and AI. 
+I'm an undergraduate studying Computer Science and Mathematics at **Sewanee: The University of the South (C'29)**, where I serve as a Student Program Lead for the Bonner program. 
 
-I'm a **Global Scholar** and **Bonner Leader** at **Sewanee: The University of the South (C'29)**, where I plan to explore Computer Science and Environmental Science.
+I'm fascinated by the high-stakes disequilibrium phase on the road to AGI--specifically how institutions and ordinary people will negotiate that messy friction--and I spend my time building civic tech, researching frontier models, and exploring the intersection of technology and humanism.
 
 ---
 
-### 🔭 What I'm Focused On
+### 🔭 What I'm Focused On Right Now
 
-- 🌱 **Learning & Exploring:** Preparing for my first year at Sewanee, where I plan to explore coursework in data structures, algorithms, and environmental data analysis.
-- 🌍 **Building for Impact:** Applying my skills in Python, web development, and data analysis to projects that serve communities and tackle environmental challenges. You can see some of my work pinned below!
-- 📖 **Reading:** Diving deeper into AI's impact on society as well as AI capabilities, ethics and governance literature.
-- 🤝 **Collaboration:** Open to connecting with fellow students, researchers, and builders who are passionate about using tech for good!
+- 🔬 **AI & Mathematics Research:** Working as a Summer Undergraduate Research Fellow (SURF) to build a privacy-preserving, Socratic SQL tutor using open-weight models (Qwen 2.5 Coder 7B, Llama 3.3 70B). Concurrently collaborating with faculty to prepare a GPT-5.4 Pro-assisted mathematical conjecture proof for publication.
+- 🏛️ **Civic Tech & Security:** Served as a Bonner Leader for the Roberson Project on Slavery, Race, and Reconciliation, where I built a map-based frontend UI for archival data and audited/patched WordPress vulnerabilities. 
+- 📊 **Program Operations:** As a Student Program Lead for Sewanee's Bonner program, I build internal Python/data tools to help support our 80+ student cohort.
+- 📚 **Learning:** Deep diving into discrete mathematics, algebraic number theory, and the philosophical/governance implications of superintelligence.
 
 ### 📫 How to Reach Me
 
-- **LinkedIn:** https://linkedin.com/in/daksh-tyagi-dev
+- **LinkedIn:** [linkedin.com/in/daksh-tyagi-dev](https://linkedin.com/in/daksh-tyagi-dev)
 - **Email:** dakshtyagi94@gmail.com
-- **Blog (Archived):** While I'm not actively writing there anymore, you can find my past thoughts at [Forever Learning](https://foreverlearning.hashnode.dev/).
