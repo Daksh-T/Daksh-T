@@ -1,6 +1,6 @@
 ## Hi, I'm Daksh 👋
 
-I'm an undergraduate (C'29) studying Computer Science and Mathematics at **Sewanee: The University of the South**, where I also serve as a Student Program Lead for the Bonner and Canale Leaders Program. 
+I'm an undergraduate (C'29) studying Computer Science and Mathematics at **Sewanee: The University of the South**, where I also serve as a **Student Program Lead** for the Bonner and Canale Leaders Program. 
 
 I'm fascinated by the high-stakes disequilibrium phase on the road to AGI--specifically, how institutions and ordinary people will negotiate that messy friction. I spend my time building civic tech, researching frontier models, and exploring the intersection of technology and humanism.
 
